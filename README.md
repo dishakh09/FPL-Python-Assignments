@@ -107,3 +107,71 @@ Total Eligible Students: 4
 ```
 
 
+---
+
+## FPL21: Missing-Value Cleaning and Group Summary
+
+### Program
+See `FPL21.py`.
+
+### Sample Test Case 1: Missing Values in Multiple Categories
+
+**Input:**
+```text
+6
+Math 80
+Math NA
+Math 100
+Science 60
+Science NA
+Science 80
+```
+
+**Output:**
+```text
+Missing Values Filled: 2
+Category Averages:
+Math: 90.00
+Science: 70.00
+```
+
+### Sample Test Case 2: No Missing Values
+
+**Input:**
+```text
+4
+Math 70
+Math 90
+Science 80
+Science 100
+```
+
+**Output:**
+```text
+Missing Values Filled: 0
+Category Averages:
+Math: 80.00
+Science: 90.00
+```
+
+### Sample Test Case 3: Multiple Missing Values in One Category
+
+**Input:**
+```text
+5
+Physics 20
+Physics NA
+Physics 40
+Chemistry 50
+Chemistry NA
+```
+
+**Output:**
+```text
+Missing Values Filled: 2
+Category Averages:
+Chemistry: 50.00
+Physics: 30.00
+```
+
+
